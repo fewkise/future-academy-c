@@ -1,0 +1,77 @@
+.section {
+  padding: 80px 20px;
+  background: #ffffff;
+  font-family: system-ui, sans-serif;
+}
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.sectionTitle {
+  font-size: 28px;
+  font-weight: 800;
+  color: #101828;
+  margin-bottom: 32px;
+}
+
+.targetGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.targetCard {
+  background: #f8f9fc;
+  padding: 32px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardNumber {
+  font-size: 24px;
+  font-weight: 800;
+  color: #2f80ed;
+}
+
+.cardText {
+  font-size: 15px;
+  color: #344054;
+  line-height: 1.5;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skillItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.checkIcon {
+  color: #27ae60;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.skillText {
+  font-size: 15px;
+  color: #475467;
+  line-height: 1.5;
+}
+
+@media (max-width: 840px) {
+  .targetGrid, .skillsGrid {
+    grid-template-columns: 1fr;
+  }
+}

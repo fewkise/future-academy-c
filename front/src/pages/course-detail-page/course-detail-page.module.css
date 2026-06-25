@@ -1,0 +1,11 @@
+.pageLayout {
+  background-color: #ffffff;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #1e293b;
+}
+.centeredState {
+  text-align: center;
+  padding: 100px;
+  font-size: 18px;
+  font-weight: 500;
+}

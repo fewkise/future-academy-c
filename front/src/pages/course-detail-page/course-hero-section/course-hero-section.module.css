@@ -1,0 +1,145 @@
+.hero {
+  background: #000924; 
+
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.container { 
+  max-width: 1200px; 
+  margin: 0 auto; 
+  padding: 0 20px; 
+}
+
+.grid { 
+  display: grid; 
+  grid-template-columns: 1.1fr 0.9fr; 
+  gap: 50px; 
+  align-items: end; 
+}
+
+.leftInfo {
+  padding-bottom: 40px;
+  padding-top: 20px;
+}
+
+.badgeIcon { 
+  font-size: 36px; 
+  color: #27AAE1; 
+  margin-bottom: 12px; 
+}
+
+.title { 
+  font-size: 42px; 
+  font-weight: 800; 
+  line-height: 1.25;
+  margin: 0 0 14px 0; 
+}
+
+.subtitle { 
+  font-size: 18px; 
+  color: #27AAE1; 
+  margin: 0 0 35px 0; 
+}
+
+.specsRow { 
+  display: flex; 
+  gap: 40px; 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+  padding-bottom: 25px; 
+  margin-bottom: 30px; 
+}
+
+.label { 
+  display: block; 
+  font-size: 13px; 
+  color: #94a3b8; 
+  margin-bottom: 4px; 
+}
+
+.val { 
+  font-size: 15px; 
+  font-weight: 600; 
+  color: #ffffff;
+}
+
+.priceContainer { 
+  display: flex; 
+  align-items: baseline; 
+  gap: 8px; 
+  margin-bottom: 30px; 
+}
+
+.from, .period { 
+  font-size: 16px; 
+  color: #94a3b8; 
+}
+
+.price { 
+  font-size: 32px; 
+  font-weight: 800; 
+  color: #ffffff; 
+}
+
+.freeCard { 
+  background: rgba(255, 255, 255, 0.02); 
+  border-left: 4px solid #F7941D; 
+  padding: 18px 20px; 
+  border-radius: 0 10px 10px 0; 
+  margin-bottom: 35px; 
+}
+
+.freeCard h4 { 
+  margin: 0 0 6px 0; 
+  color: #F7941D; 
+  font-size: 16px; 
+  font-weight: 700;
+}
+
+.freeCard p { 
+  margin: 0; 
+  font-size: 13px; 
+  color: #cbd5e1; 
+  line-height: 1.4;
+}
+
+.actionBtn { 
+  background-color: #F7941D; 
+  color: #ffffff; 
+  border: none; 
+  padding: 16px 36px; 
+  font-size: 15px; 
+  font-weight: 700; 
+  border-radius: 10px; 
+  cursor: pointer; 
+  transition: background-color 0.2s, transform 0.2s;
+  box-shadow: 0 6px 20px rgba(247, 148, 29, 0.25);
+}
+
+.actionBtn:hover {
+  background-color: #e08316;
+  transform: translateY(-1px);
+}
+
+.rightVisual {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 100%;
+}
+
+.rightVisual img { 
+  display: block;
+  height: 550px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 868px) {
+  .hero { padding: 50px 0 0 0; }
+  .grid { grid-template-columns: 1fr; gap: 30px; }
+  .leftInfo { padding-bottom: 20px; }
+  .specsRow { flex-direction: column; gap: 15px; }
+  .rightVisual img { max-height: 340px; margin: 0 auto; }
+}

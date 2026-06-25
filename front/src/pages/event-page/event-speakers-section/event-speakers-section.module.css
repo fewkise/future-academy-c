@@ -1,0 +1,87 @@
+.section { 
+  background: linear-gradient(180deg, #050716 0%, #0c0f2e 100%); 
+  color: white; 
+  padding: 90px 0; 
+}
+
+.container { 
+  max-width: 1200px; 
+  margin: 0 auto; 
+  padding: 0 20px; 
+}
+
+.title { 
+  text-align: center; 
+  font-size: 32px; 
+  font-weight: 800; 
+  margin-bottom: 55px; 
+}
+
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 25px; 
+}
+
+.card { 
+  background: white; 
+  color: #1e293b; 
+  border-radius: 20px; 
+  padding: 30px 20px; 
+  text-align: center; 
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); 
+}
+
+
+
+.ring { 
+  width: 110px; 
+  height: 110px; 
+  border-radius: 50%; 
+  margin: 0 auto 20px auto; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  
+
+  border: 3px solid transparent; 
+  background: 
+    linear-gradient(#fff, #fff) padding-box, 
+
+    linear-gradient(135deg, #F7941D 0%, #27AAE1 100%) border-box; 
+
+}
+
+.img { 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+  border-radius: 50%; 
+  background-color: #f1f5f9;
+  display: block;
+}
+
+.name { 
+  font-size: 18px; 
+  font-weight: 700; 
+  margin: 0 0 8px 0; 
+  color: #0f172a; 
+}
+
+.uni { 
+  font-size: 13px; 
+  font-weight: 600; 
+  color: #64748b; 
+  margin: 0 0 10px 0; 
+}
+
+.exp { 
+  font-size: 13px; 
+  color: #475569; 
+  line-height: 1.5; 
+  margin: 0; 
+}
+
+@media (max-width: 992px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 568px) { .grid { grid-template-columns: 1fr; } }

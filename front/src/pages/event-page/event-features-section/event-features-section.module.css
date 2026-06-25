@@ -1,0 +1,15 @@
+.features { padding: 80px 0; background: #ffffff; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.layout { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: center; }
+.owlBox { display: flex; flex-direction: column; align-items: center; }
+.owlPhoto { width: 130px; height: auto; margin-bottom: 15px; }
+.chatBubble { border: 2px solid #38bdf8; padding: 20px; border-radius: 16px; font-size: 14px; font-weight: 600; text-align: center; max-width: 260px; box-shadow: 0 10px 25px rgba(56,189,248,0.1); }
+.cardsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.featCard { background: #ffffff; padding: 20px; border-radius: 12px; box-shadow: 0 15px 35px rgba(0, 242, 254, 0.04), 0 5px 15px rgba(255, 0, 114, 0.02); }
+.iconHead { font-size: 24px; margin-bottom: 10px; }
+.iconCross { color: #1e293b; }
+.iconCircle { color: #2563eb; }
+.iconTriangle { color: #0f172a; }
+.featCard h3 { font-size: 18px; margin: 0 0 10px 0; font-weight: 700; }
+.featCard p { font-size: 13px; color: #64748b; line-height: 1.5; margin: 0; }
+@media (max-width: 992px) { .layout, .cardsGrid { grid-template-columns: 1fr; } }

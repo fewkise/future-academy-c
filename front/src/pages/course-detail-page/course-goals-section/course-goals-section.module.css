@@ -1,0 +1,156 @@
+.goals { 
+  padding: 80px 0; 
+  background-color: #f8fafc; 
+  position: relative; 
+}
+
+.container { 
+  max-width: 1200px; 
+  margin: 0 auto; 
+  padding: 0 20px; 
+}
+
+
+
+.layout { 
+  display: grid;
+  grid-template-columns: 0.35fr 1.65fr; 
+
+  gap: 40px;
+  align-items: center;
+}
+
+.owlWidget {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.owlImg { 
+  width: 140px; 
+  height: auto; 
+}
+
+
+
+.bubble {
+  position: relative;
+  background: #ffffff;
+  border: 2px solid #27AAE1; 
+
+  border-radius: 16px;
+  padding: 15px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+  text-align: center;
+  margin-top: 15px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(39, 170, 225, 0.12);
+  box-sizing: border-box;
+}
+
+.bubble::after {
+  content: '';
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 0 12px 12px 12px;
+  border-style: solid;
+  border-color: transparent transparent #27AAE1 transparent;
+}
+
+
+
+.cardsGrid { 
+  display: grid; 
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 16px; 
+  width: 100%;
+}
+
+
+
+.card { 
+  background: #ffffff; 
+  padding: 22px 16px; 
+  border-radius: 20px; 
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease;
+  position: relative;
+
+  border: 2px solid transparent;
+  background-clip: padding-box, border-box;
+  background-origin: padding-box, border-box;
+  background-image: 
+    linear-gradient(#fff, #fff), 
+    linear-gradient(135deg, #F7941D 0%, #27AAE1 100%);
+}
+
+.card:hover { 
+  transform: translateY(-5px); 
+}
+
+.iconWrapper { 
+  margin-bottom: 12px; 
+  display: flex;
+  justify-content: center;
+}
+
+.dbIcon { 
+  width: 32px; 
+  height: 32px; 
+  object-fit: contain; 
+}
+
+.fallbackIcon { 
+  font-size: 26px; 
+  color: #27AAE1; 
+}
+
+.card h3 { 
+  margin: 0 0 8px 0; 
+  font-size: 15px; 
+  color: #0f172a; 
+  font-weight: 700; 
+}
+
+.card p { 
+  margin: 0; 
+  font-size: 12px; 
+  color: #64748b; 
+  line-height: 1.4; 
+}
+
+.decorTriangle {
+  position: absolute;
+  left: 3%;
+  top: 8%;
+  font-size: 40px;
+  color: #e2e8f0;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+@media (max-width: 1100px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .cardsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .owlImg {
+    width: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cardsGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,269 @@
+.program {
+  padding: 80px 0;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectTitle {
+  font-size: 32px;
+  font-weight: 800;
+  color: #000000;
+  margin: 0 0 16px 0;
+}
+
+.sectSubtitle {
+  max-width: 850px;
+  margin: 0 0 40px 0;
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+
+.galleryWrapper {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin-bottom: 80px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.galleryWrapper::-webkit-scrollbar {
+  height: 6px;
+}
+.galleryWrapper::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.galleryContainer {
+  display: flex;
+  gap: 20px;
+  padding: 0 calc((100vw - 1160px) / 2);
+}
+
+.galleryImg {
+  width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+
+
+.mainLayout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.boxTitle {
+  font-size: 32px;
+  font-weight: 800;
+  color: #000000;
+  margin: 0 0 20px 0;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 35px;
+}
+
+
+
+.specsGrid {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.specItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.specLabel {
+  font-size: 13px;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.specValue {
+  font-size: 13px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.lineDecoration {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  border-radius: 2px;
+}
+
+.orangeLine { background-color: #F7941D; }
+.blueLine { background-color: #27AAE1; }
+
+
+
+.actionRow {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.priceTag {
+  font-size: 22px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.priceTag span {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.submitBtn {
+  background-color: #F7941D;
+  color: #ffffff;
+  border: none;
+  padding: 14px 35px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submitBtn:hover {
+  background-color: #e08316;
+}
+
+
+
+.decorSide {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+.shapesContainer {
+  position: relative;
+  width: 100%;
+  height: 120px;
+}
+
+.shapesContainer img {
+  position: absolute;
+  object-fit: contain;
+}
+
+.shapeRook { width: 35px; top: 10px; left: 10%; }
+.shapePawn { width: 24px; top: 0px; right: 40%; }
+.shapeKnight { width: 30px; bottom: 20px; left: 25%; }
+.shapeQueen { width: 32px; bottom: 0px; right: 20%; }
+
+
+
+.owlWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-top: -20px;
+}
+
+.owlImg {
+  width: 160px;
+  height: auto;
+}
+
+
+
+.speechBubble {
+  position: relative;
+  background: #ffffff;
+  border: 2px solid #27AAE1;
+  border-radius: 14px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(39, 170, 225, 0.08);
+}
+
+.speechBubble::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 70%;
+  transform: translateX(-50%);
+  border-width: 10px 10px 0 10px;
+  border-style: solid;
+  border-color: #ffffff transparent transparent transparent;
+  z-index: 2;
+}
+
+.speechBubble::before {
+  content: '';
+  position: absolute;
+  bottom: -13px;
+  left: 70%;
+  transform: translateX(-50%);
+  border-width: 11px 11px 0 11px;
+  border-style: solid;
+  border-color: #27AAE1 transparent transparent transparent;
+  z-index: 1;
+}
+
+
+
+@media (max-width: 992px) {
+  .mainLayout {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  .decorSide {
+    order: -1; 
+
+  }
+  .galleryContainer {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .specsGrid {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .sectTitle, .boxTitle {
+    font-size: 26px;
+  }
+}

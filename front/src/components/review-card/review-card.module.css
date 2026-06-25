@@ -1,0 +1,66 @@
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  width: 350px;
+  flex-shrink: 0;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  min-height: 280px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f4f6fa;
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #101828;
+}
+
+.role {
+  font-size: 12px;
+  color: #667085;
+  margin-top: 2px;
+}
+
+.text {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #344054;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-top: 1px solid #f2f4f7;
+  padding-top: 14px;
+  margin-top: 16px;
+}
+
+.star {
+  color: #f2994a;
+  font-size: 16px;
+}
+
+.rating {
+  font-size: 13px;
+  font-weight: 700;
+  color: #101828;
+}

@@ -1,0 +1,139 @@
+.hero { 
+  background: #000924; 
+
+  color: #ffffff; 
+  position: relative; 
+  overflow: hidden;
+}
+
+.container { 
+  max-width: 1200px; 
+  margin: 0 auto; 
+  padding: 0 20px; 
+}
+
+.grid { 
+  display: grid; 
+  grid-template-columns: 1.1fr 0.9fr; 
+  gap: 50px; 
+  align-items: end; 
+
+}
+
+.textSide {
+  padding-bottom: 70px; 
+  max-height: 600px;
+  padding-top:50px
+}
+
+.title { 
+  font-size: 42px; 
+  font-weight: 800; 
+  line-height: 1.25;
+  margin: 0 0 14px 0; 
+}
+
+.subTitle { 
+  font-size: 18px; 
+  color: #27AAE1; 
+
+  margin: 0 0 35px 0; 
+}
+
+.bulletsRow { 
+  display: flex; 
+  gap: 16px; 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+  padding-bottom: 30px; 
+  margin-bottom: 35px; 
+}
+
+.bullet { 
+  background: rgba(255, 255, 255, 0.02); 
+  border-radius: 6px; 
+  padding: 16px; 
+  flex: 1; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+.bullet:nth-child(1) { border-top: 3px solid #F7941D; }
+.bullet:nth-child(2) { border-top: 3px solid #27AAE1; }
+.bullet:nth-child(3) { border-top: 3px solid #F7941D; }
+
+.lbl { 
+  font-size: 13px; 
+  color: #E2E8F0; 
+  line-height: 1.4; 
+  display: block; 
+}
+
+.ctaBox h3 { 
+  font-size: 20px; 
+  margin: 0 0 15px 0; 
+  font-weight: 700; 
+}
+
+.orangeBtn { 
+  background: #F7941D; 
+
+  color: #ffffff; 
+  border: none; 
+  padding: 16px 36px; 
+  font-size: 15px; 
+  font-weight: 700; 
+  border-radius: 10px; 
+  cursor: pointer; 
+  transition: transform 0.2s, background-color 0.2s;
+  box-shadow: 0 6px 20px rgba(247, 148, 29, 0.3);
+}
+
+.orangeBtn:hover {
+  background: #e08316;
+  transform: translateY(-1px);
+}
+
+.mediaSide {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 100%;
+}
+
+
+
+.mediaSide img { 
+  display: block;
+  height: 600px;
+  width: auto;
+  object-fit: contain;
+  margin: 0;
+}
+
+.decorTriangle { 
+  position: absolute; 
+  right: 5%; 
+  top: 10%; 
+  color: rgba(255, 255, 255, 0.03); 
+  font-size: 80px; 
+  user-select: none;
+}
+
+@media (max-width: 868px) { 
+  .grid { 
+    grid-template-columns: 1fr; 
+    gap: 30px;
+  } 
+  .textSide {
+    padding-bottom: 20px;
+  }
+  .bulletsRow { 
+    flex-direction: column; 
+    gap: 12px;
+  } 
+  .mediaSide img {
+    max-height: 360px;
+    margin: 0 auto;
+  }
+}

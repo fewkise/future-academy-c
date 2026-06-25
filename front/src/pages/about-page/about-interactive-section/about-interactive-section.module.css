@@ -1,0 +1,19 @@
+.section { padding: 60px 0; background: #f8fafc; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.title { font-size: 28px; font-weight: 800; color: #0f172a; margin-bottom: 40px; text-align: center; }
+
+.tabsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.tabCard { background: #ffffff; border-radius: 20px; padding: 30px 20px; border: 2px solid transparent; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 10px 25px rgba(0,0,0,0.02); display: flex; flex-direction: column; justify-content: space-between; min-height: 140px; }
+
+.tabCard:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
+.tabCard.active { background: var(--target-color); border-color: rgba(0,0,0,0.05); }
+
+.cardText { font-size: 14px; font-weight: 700; color: #1e293b; margin: 15px 0 0 0; line-height: 1.4; }
+.icon { font-size: 24px; }
+
+@media (max-width: 992px) {
+  .tabsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .tabsGrid { grid-template-columns: 1fr; }
+}

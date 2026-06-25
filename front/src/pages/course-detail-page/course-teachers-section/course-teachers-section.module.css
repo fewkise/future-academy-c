@@ -1,0 +1,132 @@
+.teachersSection {
+  background: linear-gradient(180deg, #060818 0%, #0d1131 100%);
+  color: #ffffff;
+  padding: 90px 0;
+  position: relative;
+  overflow: hidden;
+      background-image: url('../../../assets/Group 861.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.container { 
+  max-width: 1200px; 
+  margin: 0 auto; 
+  padding: 0 20px; 
+  position: relative; 
+  z-index: 2; 
+}
+
+.sectionTitle {
+  font-size: 36px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 60px;
+  letter-spacing: -0.5px;
+}
+
+.teachersGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.teacherCard {
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease;
+}
+.teacherCard:hover {
+  transform: translateY(-8px);
+}
+
+.avatarWrapper {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+
+
+.gradientRing {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  padding: 4px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  
+
+  border: 2px solid transparent;
+  background-clip: padding-box, border-box;
+  background-origin: padding-box, border-box;
+  background-image: 
+    linear-gradient(#fff, #fff), 
+    linear-gradient(135deg, #F7941D 0%, #27AAE1 100%);
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  background-color: #e2e8f0;
+  display: block;
+}
+
+.teacherName {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #0f172a;
+}
+
+.teacherUni {
+  font-size: 13px;
+  font-weight: 600;
+  color: #27AAE1; 
+
+  margin: 0 0 12px 0;
+  line-height: 1.4;
+}
+
+.teacherExp {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 0;
+}
+
+
+
+.decorCross {
+  position: absolute;
+  top: 15%;
+  left: 5%;
+  font-size: 38px;
+  color: #F7941D;
+  opacity: 0.12;
+  transform: rotate(20deg);
+}
+.decorTriangle {
+  position: absolute;
+  bottom: 12%;
+  right: 8%;
+  font-size: 45px;
+  color: #27AAE1;
+  opacity: 0.12;
+  transform: rotate(-10deg);
+}
+
+@media (max-width: 1024px) {
+  .teachersGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 568px) {
+  .teachersGrid { grid-template-columns: 1fr; }
+}

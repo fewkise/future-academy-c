@@ -1,0 +1,290 @@
+.section {
+  max-width: 1200px;
+  margin: 60px auto 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.videoContainer {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+  aspect-ratio: 16 / 9;
+  max-height: 540px;
+  width: 100%;
+  margin-bottom: 90px;
+}
+
+.videoCover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.playButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: #ffffff;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+}
+
+.playIconInner {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 12px 0 12px 20px;
+  border-color: transparent transparent transparent #27AAE1;
+  margin-left: 6px;
+}
+
+.statsWrapper {
+  width: 100%;
+  margin-bottom: 70px;
+}
+
+.statsTitleText {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: #0F172A;
+  margin-bottom: 45px;
+}
+
+.statsGridRow {
+  display: flex;
+  gap: 100px;
+}
+
+.statBoxUnit {
+  display: flex;
+  flex-direction: column;
+}
+
+.hugeNumber {
+  font-size: 84px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: transparent;
+  -webkit-text-stroke-width: 2px;
+}
+
+.cyanGradient   { -webkit-text-stroke-color: #27AAE1; }
+.orangeGradient { -webkit-text-stroke-color: #F7941D; }
+.blueGradient   { -webkit-text-stroke-color: #2F80ED; }
+
+.statBoxLabel {
+  font-size: 15px;
+  font-weight: 600;
+  color: #475569;
+  margin-top: 12px;
+}
+
+.openDoorsBanner {
+  background: #F8C87F;
+  border-radius: 20px;
+  padding: 35px 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  cursor: pointer;
+}
+
+.bannerLeftInfo {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.dateBlockBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dateDayNumber {
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 0.9;
+  color: #0F172A;
+}
+
+.dateMonthName {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0F172A;
+  margin-top: 4px;
+}
+
+.bannerHeadingTitle {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 8px 0;
+}
+
+.bannerSubtextDesc {
+  font-size: 14px;
+  color: #334155;
+  line-height: 1.5;
+  max-width: 550px;
+  margin: 0;
+}
+
+.bannerActionBtn {
+  background: transparent;
+  border: 1px solid #0F172A;
+  border-radius: 10px;
+  padding: 12px 32px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0F172A;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quadCardsGridStructure {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 30px;
+  margin-bottom: 100px;
+}
+
+.quadCardBase {
+  border-radius: 24px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.03);
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.blueCardBg   { background: linear-gradient(135deg, #E0F2FE, #DBEAFE); }
+.greenCardBg  { background: linear-gradient(135deg, #DCFCE7, #E8F5E9); justify-content: center; align-items: center; text-align: center; }
+.pinkCardBg   { background: linear-gradient(135deg, #FCE7F3, #FDF2F8); justify-content: center; align-items: center; text-align: center; }
+.yellowCardBg { background: linear-gradient(135deg, #FEF9C3, #FFFDE7); }
+
+.quadCardHeaderIconArea {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.greenCardBg .quadCardHeaderIconArea, .pinkCardBg .quadCardHeaderIconArea {
+  margin-bottom: 16px;
+}
+
+.quadCardHeaderIconArea img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.quadCardHeadingText {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 16px 0;
+}
+
+.greenCardBg .quadCardHeadingText, .pinkCardBg .quadCardHeadingText {
+  margin-bottom: 0;
+}
+
+.quadCardParagraphDesc {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0 0 30px 0;
+}
+
+.quadCardLinkActionBtn {
+  background: #27AAE1;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 28px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  align-self: flex-start;
+  box-shadow: 0 4px 12px rgba(39, 170, 225, 0.25);
+}
+
+.rightCardsVerticalStack {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.rightCardsHorizontalRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  height: 220px;
+}
+
+.wideBottomCardLayout {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wideCardLeftFlex {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  width: 100%;
+}
+
+.wideCardLeftFlex .quadCardHeaderIconArea {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+.wideCardTextContentBlock .quadCardHeadingText {
+  margin-bottom: 6px;
+}
+
+.wideCardTextContentBlock .quadCardParagraphDesc {
+  margin-bottom: 0;
+}
+
+@media (max-width: 968px) {
+  .quadCardsGridStructure { grid-template-columns: 1fr; }
+  .rightCardsHorizontalRow { grid-template-columns: 1fr; height: auto; gap: 20px; }
+  .openDoorsBanner { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .bannerActionBtn { width: 100%; justify-content: center; }
+  .statsGridRow { flex-direction: column; gap: 35px; }
+}
+.num { 
+  font-size: 54px; 
+  font-weight: 800; 
+  line-height: 1; 
+  background: linear-gradient(90deg, #F7941D, #27AAE1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

@@ -1,0 +1,205 @@
+.wrapper {
+  width: 100%;
+  min-height: calc(100vh - 200px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 40px 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.authContainer {
+  max-width: 800px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.tabsHeader {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border-bottom: 2px solid #f2f4f7;
+  margin-bottom: 40px;
+}
+
+.tabBtn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px 24px;
+  cursor: pointer;
+  color: #667085;
+  position: relative;
+  bottom: -2px;
+}
+
+.activeTabLogin {
+  color: #101828;
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, #ff9e24, #24b0ff) 1;
+}
+
+.activeTabRegister {
+  color: #101828;
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, #24b0ff, #ff9e24) 1;
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.owlBlock {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.owlImgContainer {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.owlImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bubble {
+  position: relative;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 24px;
+  max-width: 280px;
+  border: 1px solid transparent;
+  background-image: linear-gradient(#fff, #fff), linear-gradient(90deg, #ff9e24, #24b0ff);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+.bubbleTail {
+  position: absolute;
+  left: -6px;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 10px;
+  height: 10px;
+  background: #ffffff;
+  border-left: 1px solid transparent;
+  border-bottom: 1px solid transparent;
+  background-image: linear-gradient(#fff, #fff), linear-gradient(135deg, #ff9e24, #24b0ff);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.bubbleText {
+  margin: 0;
+  font-size: 14px;
+  color: #101828;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.formBlock {
+  flex: 1;
+  max-width: 400px;
+  width: 100%;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inputField {
+  width: 100%;
+  padding: 14px 16px;
+  background: #f2f4f7;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.inputField:focus {
+  border-color: #d0d5dd;
+  background: #ffffff;
+}
+
+.socialSection {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.socialTitle {
+  font-size: 13px;
+  color: #667085;
+  margin-bottom: 12px;
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.iconImg {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+
+.iconImg:hover {
+  transform: scale(1.1);
+}
+
+.submitBtn {
+  background: #ff9f24;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submitBtn:hover {
+  background: #e68a1e;
+}
+
+.errorText {
+  color: #d92d20;
+  font-size: 14px;
+  margin: 0;
+}
+
+.successText {
+  color: #039855;
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .owlBlock {
+    justify-content: center;
+  }
+}

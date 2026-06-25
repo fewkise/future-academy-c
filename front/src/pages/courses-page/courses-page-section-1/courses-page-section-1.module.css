@@ -1,0 +1,383 @@
+.section {
+  max-width: 1200px;
+  margin: 40px auto 80px auto;
+  padding: 0 20px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+
+
+.topHeaderRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 12px;
+  margin-bottom: 40px;
+}
+
+.pageTitle {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+.tabsHeader {
+  display: flex;
+  gap: 32px;
+}
+
+.tabBtn {
+  background: transparent;
+  border: none;
+  padding: 0 0 12px 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.tabTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.tabAge {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+
+
+.tabBtn.activeTab .tabTitle {
+  color: #0f172a;
+}
+
+.tabBtn.activeTab::after {
+  content: '';
+  position: absolute;
+  bottom: -14px;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(135deg, #F7941D 0%, #27AAE1 100%);
+  border-radius: 2px;
+}
+
+
+
+.mainLayoutGrid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.filterBlock {
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 24px;
+}
+
+.filterBlockTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.customRadio {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #cbd5e1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+
+.radioLabel input[type="radio"] {
+  display: none;
+}
+
+.radioLabel input[type="radio"]:checked + .customRadio {
+  border-color:linear-gradient(135deg, #F7941D 0%, #27AAE1 100%);
+}
+
+
+
+.radioLabel input[type="radio"]:checked + .customRadio::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #F7941D 0%, #27AAE1 100%);
+}
+
+.radioText {
+  font-size: 14px;
+  color: #475569;
+  font-weight: 500;
+}
+
+
+
+.rangeInfo {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.dualRangeWrapper {
+  position: relative;
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0; 
+
+  border-radius: 4px;
+}
+
+
+
+.sliderTrackProgress {
+  position: absolute;
+  height: 100%;
+  background: linear-gradient(90deg, #F7941D 0%, #27AAE1 100%);
+  border-radius: 4px;
+  z-index: 1;
+}
+
+.rangeSlider {
+  position: absolute;
+  width: 100%;
+  background: none;
+  pointer-events: none; 
+
+  -webkit-appearance: none;
+  appearance: none;
+  left: 0;
+  top: 0;
+  height: 6px;
+  margin: 0;
+  outline: none;
+}
+
+
+
+.rangeSlider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid linear-gradient(135deg, #F7941D 0%, #27AAE1 100%);
+  cursor: pointer;
+  position: relative;
+  z-index: 3;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.rangeSlider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.bannerDummy {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.bannerImg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+.contentArea {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.directionSectionTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.directionsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dirBadge {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #334155;
+}
+
+
+
+.activeDirBadge {
+  background: #ffffff;
+  color: #0f172a;
+  font-weight: 700;
+  border: 2px solid  #F7941D ;
+}
+
+
+
+.coursesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+
+
+.courseCard {
+  border-radius: 20px;
+  padding: 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 240px;
+  text-decoration: none;
+  color: #0f172a;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+
+
+
+.blueCard   { background-color: #e0f2fe; } 
+
+.orangeCard { background-color: #ffedd5; } 
+
+.yellowCard { background-color: #fef9c3; } 
+
+.purpleCard { background-color: #f3e8ff; } 
+
+.greenCard  { background-color: #dcfce7; } 
+
+
+
+
+.courseCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 
+    0 12px 24px #f7951d54,  
+
+    0 8px 12px #27a9e15e   
+
+}
+
+.discountBadge {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  background: #ef4444;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cardMetaLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #64748b;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+
+.courseTitle {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 12px 0;
+  line-height: 1.4;
+}
+
+.courseDesc {
+  font-size: 13.5px;
+  color: #334155;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.cardFooter {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+}
+
+.courseDuration {
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.emptyText {
+  grid-column: 1 / -1;
+  color: #64748b;
+  font-size: 14px;
+  text-align: center;
+  padding: 40px 0;
+}
+
+
+
+@media (max-width: 992px) {
+  .topHeaderRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .tabsHeader {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .mainLayoutGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .coursesGrid {
+    grid-template-columns: 1fr;
+  }
+}

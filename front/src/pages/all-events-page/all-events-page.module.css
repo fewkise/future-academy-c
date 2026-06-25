@@ -1,0 +1,244 @@
+.page { 
+  background-color: #ffffff; 
+  min-height: 100vh; 
+  font-family: 'Inter', system-ui, sans-serif; 
+}
+
+.container { 
+  max-width: 1200px; 
+  margin: 0 auto; 
+  padding: 30px 20px 80px 20px; 
+}
+
+.breadcrumbs { 
+  font-size: 12px; 
+  color: #94a3b8; 
+  margin-bottom: 12px; 
+}
+
+.mainTitle { 
+  font-size: 32px; 
+  font-weight: 800; 
+  color: #0f172a; 
+  margin: 0 0 32px 0; 
+}
+
+ 
+.mainCard {
+  background-color: #f8c87f; 
+  border-radius: 16px;
+  padding: 32px 40px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  cursor: pointer;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.dateBlock {
+  text-align: center;
+  min-width: 100px;
+  border-right: 1px solid rgba(15, 23, 42, 0.15);
+  padding-right: 32px;
+}
+
+.bigDay {
+  display: block;
+  font-size: 54px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 0.9;
+}
+
+.monthLabel {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.mainInfo {
+  flex: 1;
+}
+
+.mainInfo h2 {
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0 0 8px 0;
+  color: #0f172a;
+}
+
+.mainInfo p {
+  margin: 0;
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.5;
+  max-width: 540px;
+}
+
+.actionBtn {
+  background: transparent;
+  color: #0f172a;
+  border: 1px solid #0f172a;
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.actionBtn:hover {
+  background: rgba(15, 23, 42, 0.05);
+}
+
+
+.eventsGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); 
+  gap: 24px;
+}
+
+
+.miniCard {
+  grid-column: span 2;
+  border-radius: 16px;
+  padding: 28px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.miniCard:hover, .wideCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+}
+
+
+.wideCard {
+  grid-column: span 3;
+  border-radius: 16px;
+  cursor: pointer;
+  display: flex;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.imageContainer {
+  width: 45%;
+  position: relative;
+  background: #cbd5e1;
+}
+
+.imageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cardContent {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+
+.blue        { background-color: #e0f2fe; }
+.yellow      { background-color: #fef9c3; }
+.purple      { background-color: #e0e7ff; }
+.green       { background-color: #dcfce7; }
+.pink        { background-color: #fce7f3; }
+.lightOrange { background-color: #ffedd5; }
+
+
+.darkPurple {
+  background-color: #4c1d95;
+  color: #ffffff;
+}
+.darkPurple .metaType, .darkPurple .cardDesc, .darkPurple .cardDate {
+  color: rgba(255, 255, 255, 0.7);
+}
+.darkPurple .cardTitle {
+  color: #ffffff;
+}
+
+.metaType {
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.cardIcon {
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  margin-top: 2px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  color: #0f172a;
+  line-height: 1.3;
+}
+
+.cardDesc {
+  font-size: 12.5px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 20px 0;
+  flex: 1;
+}
+
+.cardDate {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 600;
+  margin-top: auto;
+}
+
+@media (max-width: 1024px) {
+  .miniCard { grid-column: span 3; }
+  .wideCard { grid-column: span 6; }
+}
+
+@media (max-width: 768px) {
+  .mainCard {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+  .dateBlock {
+    border-right: none;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.15);
+    padding-right: 0;
+    padding-bottom: 16px;
+    width: 100%;
+    text-align: left;
+  }
+  .miniCard, .wideCard {
+    grid-column: span 6;
+  }
+  .wideCard {
+    flex-direction: column;
+  }
+  .imageContainer {
+    width: 100%;
+    height: 180px;
+  }
+}

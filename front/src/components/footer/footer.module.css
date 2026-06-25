@@ -1,0 +1,104 @@
+.footer {
+  background: #0b112c;
+  color: #ffffff;
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.infoBlock {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.logo {
+  height: 40px;
+  margin-bottom: 10px;
+  width: max-content;
+}
+
+.phone {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.address, .email, .copy {
+  color: #a5a7b4;
+  font-size: 14px;
+}
+
+.email {
+  text-decoration: none;
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.icon {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.linksGrid {
+  flex: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.column h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.column a {
+  color: #a5a7b4;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.column a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 968px) {
+  .container {
+    flex-direction: column;
+  }
+  .linksGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .linksGrid {
+    grid-template-columns: 1fr;
+  }
+}

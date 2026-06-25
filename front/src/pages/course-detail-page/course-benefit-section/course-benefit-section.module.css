@@ -1,0 +1,124 @@
+.benefits {
+  padding-top: 60px;
+  background: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.benefitsRow {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  margin-bottom: 80px;
+  text-align: left; 
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+  gap: 14px;
+}
+
+.iconBox {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.benefitImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.text {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+.blueSplitBanner {
+  background-color: #000924; 
+  color: #ffffff;
+  padding: 70px 0;
+  position: relative;
+}
+
+
+.squareBorder {
+  position: absolute;
+  top: -16px;
+  left: 0;
+  width: 100%;
+  height: 16px;
+  background-image: linear-gradient(to right, #000924 50%, transparent 50%);
+  background-size: 32px 100%; 
+}
+
+.bannerFlex {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-bottom: 45px;
+  text-align: left; 
+}
+
+.bannerFlex p {
+  font-size: 15px;
+  color: #94a3b8;
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+.centerBtn {
+  background-color: #F7941D;
+  color: #ffffff;
+  border: none;
+  padding: 14px 40px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto; 
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.centerBtn:hover {
+  background-color: #e08316;
+  transform: translateY(-1px);
+}
+
+
+@media (max-width: 1024px) {
+  .benefitsRow {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bannerFlex {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .benefitsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .benefitsRow {
+    grid-template-columns: 1fr;
+  }
+}

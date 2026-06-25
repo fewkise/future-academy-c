@@ -1,0 +1,19 @@
+.eventPage {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #64748b;
+  font-family: 'Inter', sans-serif;
+}
